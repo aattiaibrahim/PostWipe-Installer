@@ -1,5 +1,5 @@
 {
-  "generated_at": 1795468252,
+  "generated_at": 1796077345,
   "source": "ci",
   "entries": [
     {
@@ -30,13 +30,13 @@
       "app_id": "bambu-studio",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.01.70/Bambu_Studio_mac-v02.09.01.70-20261103183404.dmg"
+      "detail": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.62/Bambu_Studio_mac-v02.09.02.62-20261124164959.dmg"
     },
     {
       "app_id": "bambu-studio",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.01.70/Bambu_Studio_win-v02.09.01.70-20261103183404.exe"
+      "detail": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.62/Bambu_Studio_win-v02.09.02.62-20261124164959.exe"
     },
     {
       "app_id": "battle-net",
@@ -66,13 +66,13 @@
       "app_id": "brave",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/brave/brave-browser/releases/download/v1.100.58/Brave-Browser-universal.dmg"
+      "detail": "https://github.com/brave/brave-browser/releases/download/v1.100.59/Brave-Browser-universal.dmg"
     },
     {
       "app_id": "brave",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/brave/brave-browser/releases/download/v1.100.58/BraveBrowserSetup.exe"
+      "detail": "https://github.com/brave/brave-browser/releases/download/v1.100.59/BraveBrowserSetup.exe"
     },
     {
       "app_id": "bsg-launcher",
@@ -102,13 +102,13 @@
       "app_id": "codex",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/openai/codex/releases/download/rust-v0.171.0/codex-x86_64-apple-darwin.dmg"
+      "detail": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-x86_64-apple-darwin.dmg"
     },
     {
       "app_id": "codex",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/openai/codex/releases/download/rust-v0.171.0/codex-x86_64-pc-windows-msvc.exe"
+      "detail": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-x86_64-pc-windows-msvc.exe"
     },
     {
       "app_id": "cpu-z",
@@ -120,7 +120,7 @@
       "app_id": "ddu",
       "os": "windows",
       "status": "ok",
-      "detail": "https://files3.majorgeeks.com/4370b8ac30c7aaaa0b7971c19507ce679f8ecf2d/drivers/DDU v18.1.6.3_setup.exe"
+      "detail": "https://files1.majorgeeks.com/0b93caee71a9d214d0bbbc5622ea29507e3b8a7a/drivers/DDU v18.1.6.3_setup.exe"
     },
     {
       "app_id": "deceive",
@@ -173,8 +173,8 @@
     {
       "app_id": "endgame-op1-8k-v2",
       "os": "windows",
-      "status": "ok",
-      "detail": "https://img.endgamegear.com/downloads/Endgame_Gear_OP1_8k_v2_Configuration_Tool_v1.07.zip"
+      "status": "unknown",
+      "detail": "couldn't reach the vendor: network error while resolving URL: HTTP status client error (403 Forbidden) for url (https://endgamegear.com/pages/op1-8k-v2-downloads)"
     },
     {
       "app_id": "epic-games",
@@ -246,7 +246,7 @@
       "app_id": "git",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-64-bit.exe"
+      "detail": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe"
     },
     {
       "app_id": "gog-galaxy",
@@ -270,13 +270,13 @@
       "app_id": "helium",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/imputnet/helium-macos/releases/download/0.22.2.1/helium_0.22.2.1_arm64-macos.dmg"
+      "detail": "https://github.com/imputnet/helium-macos/releases/download/0.22.5.1/helium_0.22.5.1_arm64-macos.dmg"
     },
     {
       "app_id": "helium",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/imputnet/helium-windows/releases/download/0.22.2.1/helium_0.22.2.1_x64-installer.exe"
+      "detail": "https://github.com/imputnet/helium-windows/releases/download/0.22.5.1/helium_0.22.5.1_x64-installer.exe"
     },
     {
       "app_id": "houdoku",
@@ -318,13 +318,13 @@
       "app_id": "librewolf",
       "os": "macos",
       "status": "ok",
-      "detail": "https://dl.librewolf.net/librewolf/160.0.1-1/librewolf-160.0.1-1-macos-x86_64-package.dmg"
+      "detail": "https://dl.librewolf.net/librewolf/161.0-1/librewolf-161.0-1-macos-x86_64-package.dmg"
     },
     {
       "app_id": "librewolf",
       "os": "windows",
       "status": "ok",
-      "detail": "https://dl.librewolf.net/librewolf/160.0.1-1/librewolf-160.0.1-1-windows-x86_64-setup.exe"
+      "detail": "https://dl.librewolf.net/librewolf/161.0-1/librewolf-161.0-1-windows-x86_64-setup.exe"
     },
     {
       "app_id": "lidarr",
@@ -522,7 +522,7 @@
       "app_id": "qbittorrent",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.0/qbittorrent_5.3.0_x64_setup.exe"
+      "detail": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.1/qbittorrent_5.3.1_x64_setup.exe"
     },
     {
       "app_id": "qobuz",
@@ -588,7 +588,7 @@
       "app_id": "sharex",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/ShareX/ShareX/releases/download/v22.4.0/ShareX-22.4.0-setup-x64.exe"
+      "detail": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe"
     },
     {
       "app_id": "sonarr",
@@ -720,7 +720,7 @@
       "app_id": "translucenttb",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.2/TranslucentTB.appinstaller"
+      "detail": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB.appinstaller"
     },
     {
       "app_id": "twinkle-tray",
@@ -738,13 +738,13 @@
       "app_id": "vencord",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/Vencord/Installer/releases/download/v1.4.2/VencordInstaller.dmg"
+      "detail": "https://github.com/Vencord/Installer/releases/download/v1.5.2/VencordInstaller.dmg"
     },
     {
       "app_id": "vencord",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/Vencord/Installer/releases/download/v1.4.2/VencordInstaller.exe"
+      "detail": "https://github.com/Vencord/Installer/releases/download/v1.5.2/VencordInstaller.exe"
     },
     {
       "app_id": "virtualbox",
@@ -798,19 +798,19 @@
       "app_id": "zen-browser",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/zen-browser/desktop/releases/download/1.24.3b/zen.macos-universal.dmg"
+      "detail": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.macos-universal.dmg"
     },
     {
       "app_id": "zen-browser",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/zen-browser/desktop/releases/download/1.24.3b/zen.installer.exe"
+      "detail": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.installer.exe"
     },
     {
       "app_id": "zentimings",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/irusanov/ZenTimings/releases/download/v142.713/ZenTimings_v142.713.zip"
+      "detail": "https://github.com/irusanov/ZenTimings/releases/download/v143.751/ZenTimings_v143.751_beta.zip"
     }
   ]
 }
