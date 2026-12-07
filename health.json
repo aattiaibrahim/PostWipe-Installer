@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796077345,
+  "generated_at": 1796683511,
   "source": "ci",
   "entries": [
     {
@@ -12,13 +12,13 @@
       "app_id": "anki",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/ankitects/anki/releases/download/26.09.4/anki-26.09.4-mac-apple.dmg"
+      "detail": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-mac-apple.dmg"
     },
     {
       "app_id": "anki",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/ankitects/anki/releases/download/26.09.4/anki-26.09.4-win-x64.msi"
+      "detail": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-win-x64.msi"
     },
     {
       "app_id": "autoruns",
@@ -36,7 +36,7 @@
       "app_id": "bambu-studio",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.62/Bambu_Studio_win-v02.09.02.62-20261124164959.exe"
+      "detail": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.62/Bambu_Studio_win-v02.09.02.63.exe"
     },
     {
       "app_id": "battle-net",
@@ -66,13 +66,13 @@
       "app_id": "brave",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/brave/brave-browser/releases/download/v1.100.59/Brave-Browser-universal.dmg"
+      "detail": "https://github.com/brave/brave-browser/releases/download/v1.100.62/Brave-Browser-universal.dmg"
     },
     {
       "app_id": "brave",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/brave/brave-browser/releases/download/v1.100.59/BraveBrowserSetup.exe"
+      "detail": "https://github.com/brave/brave-browser/releases/download/v1.100.62/BraveBrowserSetup.exe"
     },
     {
       "app_id": "bsg-launcher",
@@ -102,25 +102,25 @@
       "app_id": "codex",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-x86_64-apple-darwin.dmg"
+      "detail": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-x86_64-apple-darwin.dmg"
     },
     {
       "app_id": "codex",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-x86_64-pc-windows-msvc.exe"
+      "detail": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-x86_64-pc-windows-msvc.exe"
     },
     {
       "app_id": "cpu-z",
       "os": "windows",
       "status": "ok",
-      "detail": "https://download.cpuid.com/cpu-z/cpu-z_3.02-en.exe"
+      "detail": "https://download.cpuid.com/cpu-z/cpu-z_3.02.1-en.exe"
     },
     {
       "app_id": "ddu",
       "os": "windows",
       "status": "ok",
-      "detail": "https://files1.majorgeeks.com/0b93caee71a9d214d0bbbc5622ea29507e3b8a7a/drivers/DDU v18.1.6.3_setup.exe"
+      "detail": "https://files2.majorgeeks.com/49a1f2f9b6b3030e065bec0016345c3c0e8d142c/drivers/DDU v18.1.6.3_setup.exe"
     },
     {
       "app_id": "deceive",
@@ -173,8 +173,8 @@
     {
       "app_id": "endgame-op1-8k-v2",
       "os": "windows",
-      "status": "unknown",
-      "detail": "couldn't reach the vendor: network error while resolving URL: HTTP status client error (403 Forbidden) for url (https://endgamegear.com/pages/op1-8k-v2-downloads)"
+      "status": "ok",
+      "detail": "https://img.endgamegear.com/downloads/Endgame_Gear_OP1_8k_v2_Configuration_Tool_v1.07.zip"
     },
     {
       "app_id": "epic-games",
@@ -270,13 +270,13 @@
       "app_id": "helium",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/imputnet/helium-macos/releases/download/0.22.5.1/helium_0.22.5.1_arm64-macos.dmg"
+      "detail": "https://github.com/imputnet/helium-macos/releases/download/0.22.7.1/helium_0.22.7.1_arm64-macos.dmg"
     },
     {
       "app_id": "helium",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/imputnet/helium-windows/releases/download/0.22.5.1/helium_0.22.5.1_x64-installer.exe"
+      "detail": "https://github.com/imputnet/helium-windows/releases/download/0.22.7.1/helium_0.22.7.1_x64-installer.exe"
     },
     {
       "app_id": "houdoku",
@@ -318,13 +318,13 @@
       "app_id": "librewolf",
       "os": "macos",
       "status": "ok",
-      "detail": "https://dl.librewolf.net/librewolf/161.0-1/librewolf-161.0-1-macos-x86_64-package.dmg"
+      "detail": "https://dl.librewolf.net/librewolf/161.0.1-1/librewolf-161.0.1-1-macos-x86_64-package.dmg"
     },
     {
       "app_id": "librewolf",
       "os": "windows",
       "status": "ok",
-      "detail": "https://dl.librewolf.net/librewolf/161.0-1/librewolf-161.0-1-windows-x86_64-setup.exe"
+      "detail": "https://dl.librewolf.net/librewolf/161.0.1-1/librewolf-161.0.1-1-windows-x86_64-setup.exe"
     },
     {
       "app_id": "lidarr",
@@ -468,7 +468,7 @@
       "app_id": "powertoys",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-x64.exe"
+      "detail": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe"
     },
     {
       "app_id": "prime95",
@@ -570,13 +570,13 @@
       "app_id": "rustdesk",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.dmg"
+      "detail": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-aarch64.dmg"
     },
     {
       "app_id": "rustdesk",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.exe"
+      "detail": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.exe"
     },
     {
       "app_id": "screentogif",
@@ -798,19 +798,19 @@
       "app_id": "zen-browser",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.macos-universal.dmg"
+      "detail": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.macos-universal.dmg"
     },
     {
       "app_id": "zen-browser",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.installer.exe"
+      "detail": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.installer.exe"
     },
     {
       "app_id": "zentimings",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/irusanov/ZenTimings/releases/download/v143.751/ZenTimings_v143.751_beta.zip"
+      "detail": "https://github.com/irusanov/ZenTimings/releases/download/v143.791/ZenTimings_v143.791.zip"
     }
   ]
 }
