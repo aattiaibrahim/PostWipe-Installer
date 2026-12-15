@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796683511,
+  "generated_at": 1797316181,
   "source": "ci",
   "entries": [
     {
@@ -12,13 +12,13 @@
       "app_id": "anki",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-mac-apple.dmg"
+      "detail": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-mac-apple.dmg"
     },
     {
       "app_id": "anki",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-win-x64.msi"
+      "detail": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi"
     },
     {
       "app_id": "autoruns",
@@ -29,14 +29,14 @@
     {
       "app_id": "bambu-studio",
       "os": "macos",
-      "status": "ok",
-      "detail": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.62/Bambu_Studio_mac-v02.09.02.62-20261124164959.dmg"
+      "status": "broken",
+      "detail": "resolve failed: no release asset matching 'Bambu_Studio_mac-*.dmg' in bambulab/BambuStudio"
     },
     {
       "app_id": "bambu-studio",
       "os": "windows",
-      "status": "ok",
-      "detail": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.62/Bambu_Studio_win-v02.09.02.63.exe"
+      "status": "broken",
+      "detail": "resolve failed: no release asset matching 'Bambu_Studio_win-*.exe' in bambulab/BambuStudio"
     },
     {
       "app_id": "battle-net",
@@ -66,13 +66,13 @@
       "app_id": "brave",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/brave/brave-browser/releases/download/v1.100.62/Brave-Browser-universal.dmg"
+      "detail": "https://github.com/brave/brave-browser/releases/download/v1.101.63/Brave-Browser-universal.dmg"
     },
     {
       "app_id": "brave",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/brave/brave-browser/releases/download/v1.100.62/BraveBrowserSetup.exe"
+      "detail": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveBrowserSetup.exe"
     },
     {
       "app_id": "bsg-launcher",
@@ -102,13 +102,13 @@
       "app_id": "codex",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-x86_64-apple-darwin.dmg"
+      "detail": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-x86_64-apple-darwin.dmg"
     },
     {
       "app_id": "codex",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-x86_64-pc-windows-msvc.exe"
+      "detail": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-x86_64-pc-windows-msvc.exe"
     },
     {
       "app_id": "cpu-z",
@@ -120,7 +120,7 @@
       "app_id": "ddu",
       "os": "windows",
       "status": "ok",
-      "detail": "https://files2.majorgeeks.com/49a1f2f9b6b3030e065bec0016345c3c0e8d142c/drivers/DDU v18.1.6.3_setup.exe"
+      "detail": "https://files2.majorgeeks.com/dbd3776d4fae66c6f854193c22cb95b09c2b522c/drivers/DDU v18.1.6.3_setup.exe"
     },
     {
       "app_id": "deceive",
@@ -270,13 +270,13 @@
       "app_id": "helium",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/imputnet/helium-macos/releases/download/0.22.7.1/helium_0.22.7.1_arm64-macos.dmg"
+      "detail": "https://github.com/imputnet/helium-macos/releases/download/0.23.1.1/helium_0.23.1.1_arm64-macos.dmg"
     },
     {
       "app_id": "helium",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/imputnet/helium-windows/releases/download/0.22.7.1/helium_0.22.7.1_x64-installer.exe"
+      "detail": "https://github.com/imputnet/helium-windows/releases/download/0.23.1.1/helium_0.23.1.1_x64-installer.exe"
     },
     {
       "app_id": "houdoku",
@@ -570,13 +570,13 @@
       "app_id": "rustdesk",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-aarch64.dmg"
+      "detail": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.dmg"
     },
     {
       "app_id": "rustdesk",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.exe"
+      "detail": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe"
     },
     {
       "app_id": "screentogif",
@@ -792,19 +792,19 @@
       "app_id": "winrar",
       "os": "windows",
       "status": "ok",
-      "detail": "https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-723.exe"
+      "detail": "https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-730.exe"
     },
     {
       "app_id": "zen-browser",
       "os": "macos",
       "status": "ok",
-      "detail": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.macos-universal.dmg"
+      "detail": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen.macos-universal.dmg"
     },
     {
       "app_id": "zen-browser",
       "os": "windows",
       "status": "ok",
-      "detail": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.installer.exe"
+      "detail": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen.installer.exe"
     },
     {
       "app_id": "zentimings",
